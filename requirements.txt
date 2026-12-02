@@ -1,0 +1,4 @@
+huggingface_hub
+# Gradio itself comes from sdk_version in README.md on the Space.
+# Locally: pip install "gradio[oauth]==6.33.0" -r requirements.txt
+spaces
